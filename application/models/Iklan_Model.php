@@ -16,13 +16,10 @@ class Iklan_Model extends CI_Model
         $this->db->select('*');
         $this->db->select("
         CASE
-            -- KASUS 1: Sudah Kedaluwarsa (tanggal_akhir di masa lalu)
             WHEN akhir < '$today' THEN 'tidak aktif'
             
-            -- KASUS 2: Mendekati Kedaluwarsa (tanggal_akhir dalam 7 hari ke depan)
             WHEN akhir BETWEEN '$today' AND '$upcoming_date' THEN 'akan berakhir'
             
-            -- KASUS 3: Masih Aman (di luar 7 hari ke depan)
             ELSE 'aktif'
         END AS status
     ", FALSE);

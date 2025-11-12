@@ -4,9 +4,8 @@
     <div class="app-brand demo">
         <a href="<?= base_url(); ?>" class="app-brand-link">
             <span class="app-brand-logo demo">
-                <img src="<?= base_url('assets/img/JMB.jpg'); ?>" alt="Logo" width="25">
+                <img src="<?= base_url('assets/img/JASA MARGA.jpg'); ?>" alt="Logo" width="200">
             </span>
-            <span class="app-brand-text demo menu-text fw-bolder ms-2">Iklan</span>
         </a>
 
         <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">

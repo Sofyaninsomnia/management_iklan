@@ -20,7 +20,7 @@ class Auth extends CI_Controller
 
         if ($this->form_validation->run() == FALSE) {
             $errors = validation_errors(); 
-            $this->session->set_flashdata('error', 'Username atau password tidak valid');
+            $this->session->set_flashdata('error', $errors);
             redirect('auth');
         } else {
             $username = $this->input->post('username');

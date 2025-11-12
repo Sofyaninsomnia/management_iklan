@@ -54,12 +54,12 @@
                                                 <thead>
                                                     <tr>
                                                         <th rowspan="2" class="text-center align-middle">No.</th>
-                                                        <th rowspan="2" class="text-center align-middle">Mitra</th>
+                                                        <th rowspan="2" class="text-center align-middle" style="min-width: 150px;">Mitra</th>
                                                         <th rowspan="2" class="text-center align-middle">No. SPK/BAK</th>
                                                         <th rowspan="2" class="text-center align-middle">Lokasi/KM</th>
                                                         <th rowspan="2" class="text-center align-middle">Jalur</th>
                                                         <th rowspan="2" class="text-center align-middle">Letak</th>
-                                                        <th rowspan="2" class="text-center align-middle">Nilai Kontrak</th>
+                                                        <th rowspan="2" class="text-center align-middle" style="min-width: 150px;">Nilai Kontrak</th>
 
                                                         <th colspan="2" class="text-center">Jangka Waktu</th>
 
@@ -70,8 +70,8 @@
                                                         <th rowspan="2" class="text-center align-middle">Aksi</th>
                                                     </tr>
                                                     <tr>
-                                                        <th class="text-center">Awal</th>
-                                                        <th class="text-center">Akhir</th>
+                                                        <th class="text-center" style="min-width: 200px;">Tanggal Awal</th>
+                                                        <th class="text-center" style="min-width: 200px;">Tanggal Akhir</th>
                                                     </tr>
                                                 </thead>
 
@@ -150,6 +150,10 @@
                                                 <div class="mb-1">
                                                     <label for="status" class="col-form-label">Status Amandemen</label>
                                                     <input type="text" name="status_amandemen" class="form-control" placeholder="Status Amandemen"></input>
+                                                </div>
+                                                <div class="mb-1">
+                                                    <label for="file" class="col-form-label">File</label><small class="text-danger"> maximal 10mb</small>
+                                                    <input type="file" name="file" class="form-control">
                                                 </div>
                                                 <div class="mb-1">
                                                     <label for="keterangan" class="col-form-label">Keterangan</label>
